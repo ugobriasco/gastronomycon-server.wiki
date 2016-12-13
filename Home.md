@@ -1,1 +1,1 @@
-Welcome to the grocerybot wiki!
+Grocerybot is an open source program powered by matchyourtie.com
