@@ -49,7 +49,7 @@ Returns a list of groceries that match certain criteria.
 Requesting all the en_GB terms matching 'garlic', with translation in German and Italian.
 
 ```bash
-curl -H 'Content-Type: application/json' -H 'x-api-key: YOUR_API_KEY' 'http://localhost:3000/api/v1.0/grocery?lang=de_DE&primaryName=garlic&translate[]=en_GB&translate[]=it_IT&translate[]=de_DE'
+curl -H 'Content-Type: application/json' -H 'x-api-key: YOUR_API_KEY' 'http://gcon.matchyourtie.com/api/v1.0/grocery?lang=de_DE&primaryName=garlic&translate[]=en_GB&translate[]=it_IT&translate[]=de_DE'
 ```
 
 Response:
