@@ -1,3 +1,5 @@
+The current api endpoint is: `https://api.gastronomycon.io/v1.0`
+
 ## GET /grocery
 
 Lists groceries
@@ -49,7 +51,7 @@ Returns a list of groceries that match certain criteria.
 Requesting all the en_GB terms matching 'garlic', with translation in German and Italian.
 
 ```bash
-curl -g -H 'Content-Type: application/json' -H 'x-api-key: YOUR_API_KEY' 'http://gcon.matchyourtie.com/api/v1.0/grocery?lang=en_GB&name=garlic&translate[]=en_GB&translate[]=it_IT&translate[]=de_DE'
+curl -g -H 'Content-Type: application/json' -H 'x-api-key: YOUR_API_KEY' 'https://api.gastronomycon.io/v1.0/grocery?lang=en_GB&name=garlic&translate[]=en_GB&translate[]=it_IT&translate[]=de_DE'
 ```
 
 Response:
